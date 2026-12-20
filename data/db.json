@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": "Alex",
+        "email": "alex@example.com",
+        "projects": [
+            {
+                "id": 1,
+                "title": "CLI Tool",
+                "description": "",
+                "due_date": "2026-12-31",
+                "tasks": [
+                    {
+                        "id": 1,
+                        "title": "Implement add-task",
+                        "status": "Completed",
+                        "assigned_to": "Alex"
+                    }
+                ]
+            }
+        ]
+    }
+]
